@@ -1,0 +1,4 @@
+Model,Classes,Precision,Recall,mAP@0.5,mAP@0.5:0.95,Inference (ms),FPS
+Baseline (pretrained COCO),8 shared*,0.2191,0.0862,0.0644,0.0335,9.2902,107.64
+Fine-tuned (best.pt),8 shared*,0.4265,0.3201,0.2925,0.162,8.9304,111.9772
+Fine-tuned (best.pt),all 10,0.3805,0.2993,0.2612,0.1433,8.9304,111.9772

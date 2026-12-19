@@ -1,0 +1,25 @@
+{
+ "train_config": {
+  "model": "yolov8n.pt",
+  "epochs": 40,
+  "batch": 16,
+  "imgsz": 640,
+  "optimizer": "AdamW",
+  "lr0": 0.001,
+  "lrf": 0.01,
+  "momentum": 0.937,
+  "weight_decay": 0.0005,
+  "patience": 15,
+  "seed": 42,
+  "deterministic": true,
+  "data": "/content/datasets/VisDrone/visdrone.yaml"
+ },
+ "split_sizes": {
+  "train": 6471,
+  "val": 548,
+  "test-dev": 1610
+ },
+ "seed": 42,
+ "sample_n": 300,
+ "conf": 0.25
+}

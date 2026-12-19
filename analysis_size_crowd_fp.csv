@@ -1,0 +1,11 @@
+,Baseline,Fine-tuned
+Precision@0.25,0.7554,0.7103
+Recall@0.25,0.0725,0.3967
+Recall small,0.0133,0.2439
+Recall medium,0.1828,0.7167
+Recall large,0.3568,0.8419
+Recall crowded,0.0553,0.2982
+Recall sparse,0.0915,0.5055
+FP / image,1.0867,7.4933
+FP / image (crowded),1.4605,12.7368
+Mean confidence,0.4262,0.549
